@@ -27,7 +27,7 @@ Runnable [IPOR Fusion](https://ipor.io/) Plasma Vault stories in TypeScript and 
 | S6 | `test/06-aggregator-zap-ethereum.ts`, `test/06-aggregator-zap-base.ts` | Zap through KyberSwap and Velora on Ethereum, and KyberSwap on Base |
 | S7 | `test/07-alpha-cycle-base.ts` | Alpha supplies to Aave V3, refreshes balances, exits |
 | S8 | `test/08-instant-withdraw-and-redeem-base.ts` | Instant withdraw and redeem, instant-withdrawal fuses, withdraw fee |
-| S9 | `test/09-scheduled-withdraw-base.ts` | The depositor signs two transactions (`requestShares`, `redeemFromRequest`) and the Alpha releases the funds (`releaseFunds`), plus partial, overwrite, expiry |
+| S9 | `test/09-scheduled-withdraw-base.ts` | Scheduled withdrawal in two transactions (`requestShares`, `redeemFromRequest`), Alpha `releaseFunds`, request fee, partial, overwrite, expiry |
 | S10 | `test/10-plasma-vault-operations-base.ts` | Fees, harvest, supply cap and share transfers on Base |
 | S11 | `test/11-governance-base.ts` | Execution delays, scheduled calls, Guardian cancel and pause on Base |
 | S12 | `test/12-erc4626-market-base.ts` | Install, supply and exit an ERC-4626 market on Base |
